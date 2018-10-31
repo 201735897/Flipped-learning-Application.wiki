@@ -23,6 +23,14 @@ Small group work
 5. Required technology: Socket programing
 multithread, Pop-up Activity to display a pop-up when running the app, Open chat multicasting, Video Streaming
 
+6. Timeline: 
+* 10/17 Proposal presentation
+* 10/20~21 Designing simple code Team meeting
+* 10/27~28 Team meeting(Distributing roles)
+* 10/31 Proposal meeting with TA
+* 11/10~11 Combine code & test
+* 11/19~12/1 Team project progress(check up by TA)
+* 12/12 Final presentation
 
 
 
